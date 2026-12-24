@@ -1,1 +1,36 @@
 /* You can customize theme styles here */
+/* Portfolio 2.0 */
+.contact__info { padding: 16px 0 0; }
+.contact__line { max-width: 620px; margin-bottom: 24px; }
+@media (min-width: 992px) { .contact__info { display: flex; align-items: center; justify-content: space-between; gap: 48px; } .contact__line { margin: 0; } .contact__actions { flex-shrink: 0; } }
+.contact__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.experience__earlier { font-size: 14px; font-weight: 300; color: #333; margin-top: 4px; }
+.problem__icon { color: #e93e34; margin-bottom: 16px; display: block; }
+
+/* Skills grid: even columns, consistent logo height */
+#portfolio h2 + .row--padded { margin-top: 40px; }
+#portfolio .clients { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 24px; margin: 0; align-items: center; }
+#portfolio .clients__item { margin: 0; }
+#portfolio .clients__item img { height: 28px; width: auto; max-width: 100%; object-fit: contain; }
+@media (min-width: 768px) { #portfolio .clients { grid-template-columns: repeat(3, 1fr); gap: 48px 32px; } #portfolio .clients__item img { height: 34px; } }
+@media (min-width: 992px) { #portfolio .clients { grid-template-columns: repeat(4, 1fr); } }
+
+/* Experience timeline */
+#experience h2 { margin-bottom: 40px; }
+.timeline { position: relative; padding-left: 32px; }
+.timeline::before { content: ''; position: absolute; left: 5px; top: 8px; bottom: 8px; width: 2px; background: #dbe0e4; }
+.timeline__item { position: relative; display: grid; grid-template-columns: 1fr; gap: 12px; padding-bottom: 48px; }
+.timeline__item:last-child { padding-bottom: 0; }
+.timeline__item::before { content: ''; position: absolute; left: -32px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #fff; border: 2px solid #e93e34; }
+.timeline__item:first-child::before { background: #e93e34; }
+.timeline__text { margin: 0; font-size: 16px; line-height: 1.78; letter-spacing: -.2px; color: #000; font-weight: 300; }
+.timeline__actions { margin-top: 48px; }
+@media (min-width: 768px) {
+  .timeline__item { grid-template-columns: 280px 1fr; gap: 48px; }
+  .timeline__text { font-size: 18px; }
+}
+#portfolio .projects__intro { margin-top: -16px; margin-bottom: 0; }
+@media (min-width: 992px) { #portfolio .projects__intro { margin-top: -40px; margin-bottom: -24px; } }
+.btn-outline-black { color: #000; background-color: #fff; border-color: #000; transition: color .35s ease, background-color .35s ease; }
+.btn-outline-black:hover, .btn-outline-black:focus { color: #fff; background-color: #000; }
+.contact__actions .btn { margin: 0; flex: 0 0 auto; }
